@@ -1,0 +1,78 @@
+
+  
+.tiimg{
+display: flex;
+border-radius: 20px;
+justify-content: center;
+align-items: center;
+gap: 50px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+padding: 30px;
+}
+
+
+.about{
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ background-color: rgb(255, 109, 65);
+border-radius:20px ;
+padding: 5px;
+color: white;
+}
+   
+.img3{
+align-items: center;
+display: flex;
+padding: 30px;
+}
+
+.img3 img{
+    height: 400px; 
+}
+
+
+
+
+.img3{
+ justify-content: center;
+
+
+}
+
+.jojocard{
+    display: flex;
+    background-color: rgb(255, 105, 60);
+    flex-direction: column;
+    width: 240px;
+    height:  250px ;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 20px;
+    color: white;
+}
+
+.jojocard img{
+   width: 210px;
+   height: 220px;
+   border-radius: 20px;
+}
+
+.jojocard span{
+   color: rgb(255, 255, 255);
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+}
+
+.jojogeral{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+.jojocard:hover{
+    scale: 1.1;
+}
+
+
+
